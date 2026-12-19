@@ -1,0 +1,8 @@
+representative 1 unitary and complementary ranks mod 137 [15, 15]
+representative -1 unitary and complementary ranks mod 137 [15, 15]
+representative 0 unitary and complementary ranks mod 137 [15, 15]
+square assignments by filling edge slots 3166
+rejected: reverse
+rejected: square
+rejected: norm
+rejected: rank
